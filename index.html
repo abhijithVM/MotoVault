@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MotoVault: a beginner-friendly vehicle service tracker."
+    />
+    <title>MotoVault | Vehicle Service Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="MotoVault home">
+        <span class="brand-mark">M</span>
+        <span>MotoVault</span>
+      </a>
+      <p class="tagline">Keep every ride road-ready.</p>
+    </header>
+
+    <main id="top" class="page-shell">
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">YOUR GARAGE DASHBOARD</p>
+        <h1 id="page-title">Your vehicles, in one secure place.</h1>
+        <p>
+          Add a vehicle and track its current service status. This small app is
+          built to help you learn HTML, CSS, and JavaScript one feature at a time.
+        </p>
+      </section>
+
+      <section class="dashboard" aria-label="Garage summary">
+        <article class="stat-card">
+          <span class="stat-label">Total vehicles</span>
+          <strong id="total-count">0</strong>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">In service</span>
+          <strong id="service-count">0</strong>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Ready to ride</span>
+          <strong id="ready-count">0</strong>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <section class="panel" aria-labelledby="add-vehicle-title">
+          <div class="section-heading">
+            <p class="eyebrow">STEP 1</p>
+            <h2 id="add-vehicle-title">Add a vehicle</h2>
+          </div>
+
+          <form id="vehicle-form">
+            <label for="vehicle-name">Vehicle name</label>
+            <input
+              id="vehicle-name"
+              name="vehicleName"
+              type="text"
+              placeholder="e.g. City Commuter"
+              required
+            />
+
+            <label for="vehicle-brand">Brand and model</label>
+            <input
+              id="vehicle-brand"
+              name="vehicleBrand"
+              type="text"
+              placeholder="e.g. Honda Activa 6G"
+              required
+            />
+
+            <label for="registration-number">Registration number</label>
+            <input
+              id="registration-number"
+              name="registrationNumber"
+              type="text"
+              placeholder="e.g. KA 01 AB 1234"
+              required
+            />
+
+            <label for="service-status">Current status</label>
+            <select id="service-status" name="serviceStatus">
+              <option value="Ready">Ready</option>
+              <option value="In Service">In Service</option>
+              <option value="Needs Attention">Needs Attention</option>
+            </select>
+
+            <button class="primary-button" type="submit">Save vehicle</button>
+          </form>
+        </section>
+
+        <section class="panel" aria-labelledby="vehicle-list-title">
+          <div class="section-heading section-heading-row">
+            <div>
+              <p class="eyebrow">STEP 2</p>
+              <h2 id="vehicle-list-title">My garage</h2>
+            </div>
+            <button id="clear-garage" class="text-button" type="button">Clear all</button>
+          </div>
+
+          <div id="vehicle-list" class="vehicle-list" aria-live="polite"></div>
+          <p id="empty-state" class="empty-state">
+            Your garage is empty. Add your first vehicle using the form.
+          </p>
+        </section>
+      </section>
+
+      <section class="learning-note" aria-labelledby="learning-title">
+        <p class="eyebrow">WHAT YOU JUST USED</p>
+        <h2 id="learning-title">Learning checkpoints</h2>
+        <ul>
+          <li><strong>HTML:</strong> sections, forms, labels, buttons, and lists.</li>
+          <li><strong>CSS:</strong> layout, colors, spacing, responsive design, and states.</li>
+          <li><strong>JavaScript:</strong> form events, arrays, functions, DOM updates, and local storage.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>Built as a learning project · MotoVault</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
