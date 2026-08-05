@@ -6,7 +6,7 @@
     <title>MotoVault</title>
     <link rel="stylesheet" href="style.css" />
   </head>
-  <script src="script.js"></script>
+
   <body>
     <header>
       <h1>MotoVault</h1>
@@ -14,22 +14,36 @@
     </header>
 
     <main>
-      <h2>My Vehicles</h2>
-      <button id="add-vehicle-button">Add Vehicle</button>
-      <p id="message">No vehicles added yet.</p>
-    </main>
-    <ul>
-      <main>
+      <section class="card">
+        <h2>My Vehicles</h2>
+        <button id="add-vehicle-button">Add Vehicle</button>
+        <p id="message">No vehicles added yet.</p>
+      </section>
+
+      <section class="card hidden" id="vehicle-form-card">
+        <h2>Add Vehicle</h2>
+        <form id="vehicle-form">
+          <label>
+            Vehicle Name
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Registration Number
+            <input type="text" name="reg" required />
+          </label>
+          <div class="form-actions">
+            <button type="submit">Save Vehicle</button>
+            <button type="button" id="cancel-button">Cancel</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card hidden" id="vehicle-list-card">
         <div id="vehicle-list">
-          <ul id="vehicles">
-            <li class="vehicle-item">
-              <span class="vehicle-name">Honda CBR600RR</span>
-              <button class="edit-button">Edit</button>
-              <button class="delete-button">Delete</button>
-            </li>
-          </ul>
+          <ul id="vehicles"></ul>
         </div>
-      </main>
-    </ul>
+      </section>
+    </main>
+    <script src="script.js"></script>
   </body>
 </html>
