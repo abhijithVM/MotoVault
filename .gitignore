@@ -1,3 +1,13 @@
 .DS_Store
-node_modules/
-dist/
+.idea/
+.gradle/
+**/build/
+local.properties
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+keystore.properties
+*.jks
+*.keystore
+

@@ -1,27 +1,25 @@
 # MotoVault
 
-A beginner-friendly vehicle service tracker. This version is intentionally built with plain HTML, CSS, and JavaScript before moving to React.
+MotoVault is an Android garage app written in Kotlin. It helps keep vehicle details, photos, registration and pollution certificates, insurance information, and renewal reminders together.
 
-## Run it
+## Project
 
-Open `index.html` in a browser. For automatic refresh while learning, install the **Live Server** extension in VS Code and choose **Open with Live Server**.
+- **Platform:** Android
+- **Language:** Kotlin
+- **UI:** Jetpack Compose
+- **Application ID:** `com.motovault`
 
-## Learning order
+## Open and run
 
-1. **HTML:** Read `index.html`. Identify the header, main sections, form, buttons, and IDs.
-2. **CSS:** Read `style.css`. Change a color, margin, and grid setting to see what happens.
-3. **JavaScript:** Read `script.js`. Add a vehicle, refresh the page, and see how `localStorage` preserves it.
-4. **Practice:** Add a vehicle image, a service date field, or a filter for vehicle status.
-5. **React:** Rebuild the vehicle form, list, and dashboard as React components using the same features.
+Open this folder in the latest stable Android Studio, let Gradle sync, then run the `app` configuration on an emulator or Android device. Android SDK configuration is managed by Android Studio; `local.properties` is intentionally ignored.
 
-## Suggested React component map
+## Initial scope
 
-```
-App
-├── Header
-├── DashboardStats
-├── VehicleForm
-├── VehicleList
-│   └── VehicleCard
-└── LearningNote
-```
+- Garage overview with a list of vehicles
+- Vehicle profile fields for make, model, year, registration number, and notes
+- Vehicle photo support
+- Document records for RC, pollution test certificate, and insurance
+- Expiry dates and renewal reminders
+
+The current app is a UI and data-model starting point. Persistent storage, document/photo selection, and scheduled notifications are the next implementation steps.
+
