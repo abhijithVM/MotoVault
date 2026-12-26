@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+  
+    {
+      "name": "Run MotoGarage on Android",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "adb shell am start -n com.example.motogarage/.MainActivity",
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "MotoGarage: install debug app"
+    }
+  ]
+}
